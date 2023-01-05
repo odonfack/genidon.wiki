@@ -3,9 +3,9 @@ Using Amazon S3 is a cheap and effective way to host static websites and other w
 ## Architecture
 ![image](https://user-images.githubusercontent.com/44838804/210846720-11d268ae-4774-4cd9-9066-7546bcd226e6.png)
 
-### 1. Configure the Website on S3
-### 2. Use CloudFront to serve the website 
-### 3. Configure third-party domain name for CloudFront distribution
+### Configure the Website on S3
+### Use CloudFront to serve the website 
+### Configure third-party domain name for CloudFront distribution
 
 
 
